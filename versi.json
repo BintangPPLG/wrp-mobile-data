@@ -1,0 +1,11 @@
+{
+  "version": "1.7.0",
+  "size": 36161830,
+  "sha256": "6636f2809090b9eb67e0a4bf3c770019249b6accf547551cc2686d02cf37ba05",
+  "notes": [
+    "Aplikasi memberi tahu kalau ada versi baru, lengkap dengan ringkasan perubahannya. Pembaruan diunduh dan dipasang langsung dari sini.",
+    "Unduhan data game yang terputus dilanjutkan dari bagian terakhir, tidak mengulang dari awal.",
+    "Tampilan baru dengan identitas resmi WRP, dan kabar kota tampil sebagai koran SAN News.",
+    "WRP Mobile menggantikan WRP Mobile Launcher. Launcher lama boleh dihapus."
+  ]
+}
